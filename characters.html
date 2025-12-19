@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Karakter — Wind Breaker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-bar">
+      <img src="image/windbreaker.png" alt="Logo Wind Breaker" class="logo">
+      <div class="header-text">
+        <h1 class="judul">WIND BREAKER</h1>
+        <p class="subjudul">Manhwa oleh Jo Yong-seok — Fanpage</p>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Beranda</a>
+      <a href="about.html">Tentang</a>
+      <a href="characters.html" class="active">Karakter</a>
+      <a href="gallery.html">Galeri</a>
+      <a href="media.html">Media</a>
+      <a href="contact.html">Kontak</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Karakter Utama</h2>
+
+      <div class="cards-grid">
+        <article class="char-card" onclick="toggleDetail(this)">
+          <img src="image/Jo Jahyon.jpeg" alt="Jay Jo">
+          <h3>Jay Jo (Jo Ja Hyun)</h3>
+          <p class="short">
+            Tokoh utama; siswa teladan yang menemukan kebebasan lewat bersepeda.
+          </p>
+
+     <div class="char-detail">
+      <p>
+      Jay Jo dikenal sebagai siswa berprestasi dengan kepribadian pendiam.
+      Ia awalnya hidup di bawah tekanan akademik, namun menemukan jati diri
+      dan kebebasan melalui dunia balap sepeda jalanan.
+    </p>
+  </div>
+</article>
+
+
+        <article class="char-card" onclick="toggleDetail(this)">
+          <img src="image/Kwon hyuk.jpeg" alt="Kwon Hyuk">
+          <h3>Kwon Hyuk</h3>
+          <p class="short">
+          Teman dekat Jay; supel dan selalu jadi penyemangat tim.
+        </p>
+        
+        <div class="char-detail">
+          <p>
+            Kwon Hyuk dikenal sebagai sosok yang ramah dan mudah bergaul.
+            Ia menjadi salah satu orang pertama yang mendukung Jay
+            untuk terjun ke dunia balap sepeda dan selalu menjaga
+            kekompakan tim Wind Breaker.
+          </p>
+        </div>
+      </article>
+
+
+        <article class="char-card" onclick="toggleDetail(this)">
+          <img src="image/Shelly.jpeg" alt="Shelly">
+          <h3>Shelly</h3>
+          <p class="short">
+            Anggota setia Wind Breaker Crew; kompetitif dan penuh energi.
+          </p>
+
+         <div class="char-detail">
+          <p>
+            Shelly merupakan karakter yang percaya diri dan memiliki
+            semangat tinggi dalam setiap balapan.
+            Ia dikenal disiplin, kompetitif, dan sering
+            menjadi motivasi bagi anggota tim lainnya.
+          </p>
+        </div>
+      </article>
+
+
+        <article class="char-card" onclick="toggleDetail(this)">
+          <img src="image/Vinny.jpeg" alt="Vinny Hong">
+          <h3>Vinny Hong</h3>
+          <p class="short">
+            Rival awal Jay; gaya balapnya agresif namun lama-lama saling menghormati.
+          </p>
+
+          <div class="char-detail">
+            <p>
+              Vinny Hong dikenal dengan gaya balap yang agresif dan penuh ambisi.
+              Awalnya ia menjadi rival Jay, namun seiring berjalannya cerita,
+              hubungan mereka berkembang menjadi saling menghargai
+              sebagai sesama pembalap.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Fanpage — Wind Breaker • © 2025</p>
+  </footer>
+
+  <script>
+    function toggleDetail(card) {
+      document.querySelectorAll(".char-card").forEach(c => {
+        if (c !== card) {
+          c.classList.remove("active");
+    }
+  });
+
+  card.classList.toggle("active");
+  }
+
+</script>
+</body>
+</html>
